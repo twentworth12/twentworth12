@@ -9,4 +9,3 @@ Previously CMO at Recorded Future ($90M to $350M+ ARR, acquired by Mastercard), 
 - 💼 [LinkedIn](https://www.linkedin.com/in/twentworth/)
 - 🐦 [X](https://twitter.com/twentworth12)
 
-I still ship code. Latest: [linkedin-ads-manager-plugin](https://github.com/twentworth12/linkedin-ads-manager-plugin), a Claude Cowork plugin for managing LinkedIn ad campaigns.
